@@ -1,4 +1,6 @@
 # Project: Personal Finance Tracker
+##Screenshot
+![My project](images/screenshot.png)
 
 ## Prepared By:
 Ayzat
