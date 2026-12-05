@@ -104,7 +104,7 @@ Example:
 
 ## Tests
 
-![My project](images/Снимок экрана 2026-12-05 в 14.12.09.png)
+![My project](Снимок экрана 2026-12-05 в 14.12.09.png)
 
 ## Conclusion
 
