@@ -104,7 +104,7 @@ Example:
 
 ## Tests
 
-![My project](Снимок экрана 2026-12-05 в 14.12.09.png)
+![My project](blob/9e77a910ada48b5c4f3d30c5516f6c59cacd9c29/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-05%20%D0%B2%2014.12.09.png)
 
 ## Conclusion
 
