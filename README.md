@@ -104,7 +104,7 @@ Example:
 
 ## Tests
 
-![My project]([Снимок экрана 2026-12-05 в 14.14.03.png](https://github.com/ayzataibekova-svg/assigment1/blob/e51f78c6398268c94b521ea494f2933ff744797b/images/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-05%20%D0%B2%2014.14.03.png))
+![My project](https://github.com/ayzataibekova-svg/assigment1/blob/e51f78c6398268c94b521ea494f2933ff744797b/images/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-05%20%D0%B2%2014.14.03.png)
 
 ## Conclusion
 
