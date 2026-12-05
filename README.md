@@ -104,23 +104,7 @@ Example:
 
 ## Tests
 
-Example inputs:
-
-```text
-salary 20000 KGS
-received 100 USD
-paid 500 KGS for food
-coffee 200 KGS
-bought 6000 KGS for clothes
-STOP
-```
-
-Expected results:
-
-- Total income: 28700 KGS
-- Total expenses: 6700 KGS
-- Balance: 22000 KGS
-- Warnings: 0
+![oOo](Снимок экрана 2026-12-05 в 14.12.09.png)
 
 ## Conclusion
 
