@@ -8,11 +8,11 @@ Ayzat
 
 ## Presentation Link
 
-Add your presentation link here.
+[present](https://canva.link/31eq9m57hr288s2)
 
 ## Video Link
 
-Add your project video link here.
+=
 
 ## Description
 
