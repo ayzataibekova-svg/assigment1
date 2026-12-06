@@ -12,7 +12,7 @@ Ayzat
 
 ## Video Link
 
-[v}(video1167836038.mp4)
+[v](video1167836038.mp4)
 
 ## Description
 
